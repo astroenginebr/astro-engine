@@ -1,7 +1,7 @@
 {
   "name": "astro-engine",
-  "version": "0.1.0",
-  "description": "Build, preview and integrate Astro Engine checkouts through OAuth and the remote MCP server. Publication always requires human approval in the Astro panel.",
+  "version": "0.2.0",
+  "description": "Brazilian payment infrastructure for SaaS through OAuth and remote MCP: understand the account, create products, plans and prices, build and personalize checkouts, validate, preview, request human-approved publication and integrate the app with SDK, API and signed webhooks. Zero additional transaction fees; money settles in your own gateway.",
   "author": {
     "name": "Astro Engine",
     "url": "https://astroengine.com.br"
@@ -15,9 +15,13 @@
     "payments",
     "checkout",
     "subscriptions",
+    "saas-billing",
+    "pix",
+    "brazil",
+    "payment-orchestration",
     "mcp",
-    "saas",
-    "pix"
+    "ai-checkout-builder",
+    "vibe-coding"
   ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"

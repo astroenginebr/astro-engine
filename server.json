@@ -3,7 +3,7 @@
   "name": "br.com.astroengine/astro-engine",
   "title": "Astro Engine",
   "description": "Create products, plans and checkouts with AI agents. No additional transaction fees.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "websiteUrl": "https://astroengine.com.br",
   "repository": {
     "url": "https://github.com/astroenginebr/astro-engine",

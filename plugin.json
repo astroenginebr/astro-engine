@@ -1,24 +1,43 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "astro-engine",
-  "version": "0.1.0",
-  "description": "Build and integrate commercial Astro checkouts through OAuth and remote MCP.",
+  "version": "0.2.0",
+  "description": "Brazilian payment infrastructure for SaaS through OAuth and remote MCP: understand the account, create products, plans and prices, build and personalize checkouts, validate, preview, request human-approved publication and integrate the app with SDK, API and signed webhooks. Zero additional transaction fees; money settles in your own gateway.",
   "author": {
     "name": "Astro Engine",
     "url": "https://astroengine.com.br"
   },
   "homepage": "https://astroengine.com.br/docs/",
-  "keywords": ["payments", "checkout", "subscriptions", "mcp", "saas"],
+  "keywords": [
+    "payments",
+    "checkout",
+    "subscriptions",
+    "saas-billing",
+    "pix",
+    "brazil",
+    "payment-orchestration",
+    "mcp",
+    "ai-checkout-builder",
+    "vibe-coding"
+  ],
   "extensions": {
     "com.openai": {
       "onboardingSkill": "./skills/astro-checkout/SKILL.md",
       "interface": {
         "displayName": "Astro Engine",
-        "shortDescription": "Build, preview and integrate Astro checkouts.",
-        "longDescription": "Create products and plans, directly edit CheckoutDocument, manage assets, preview, request human-approved publication and integrate applications with SDK, API and signed webhooks.",
+        "shortDescription": "Monetize your SaaS with AI: build checkouts, plans and subscriptions with Pix and cards.",
+        "longDescription": "Brazilian payment infrastructure for SaaS through OAuth and remote MCP: understand the account, create products, plans and prices, build and personalize checkouts, validate, preview, request human-approved publication and integrate the app with SDK, API and signed webhooks. Zero additional transaction fees; money settles in your own gateway.",
         "developerName": "Astro Engine",
         "category": "Developer Tools",
-        "capabilities": ["Products and plans", "CheckoutDocument editing", "Assets", "Publication approvals", "Integration guidance"],
+        "capabilities": [
+          "Account overview and onboarding",
+          "Products, plans and prices",
+          "Checkout building and design",
+          "Commercial validation",
+          "Publication approvals",
+          "Sales summary",
+          "Integration guidance"
+        ],
         "websiteURL": "https://astroengine.com.br",
         "privacyPolicyURL": "https://astroengine.com.br/privacidade",
         "defaultPrompt": [

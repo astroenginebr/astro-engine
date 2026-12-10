@@ -13,7 +13,9 @@
             "registrationUrl": "https://api.astroengine.com.br/oauth/register",
             "authorizationServerBase": "https://api.astroengine.com.br/oauth",
             "resource": "https://api.astroengine.com.br/mcp",
-            "client": { "mode": "dcr" },
+            "client": {
+              "mode": "dcr"
+            },
             "baseScopes": [
               "products:read",
               "products:write",
@@ -24,7 +26,8 @@
               "assets:write",
               "publication_requests:write",
               "gateway_connections:initiate",
-              "integrations:read"
+              "integrations:read",
+              "sales:read"
             ]
           }
         }

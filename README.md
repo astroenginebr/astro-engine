@@ -1,6 +1,12 @@
 # Astro Engine for AI agents
 
-Connect AI agents to [Astro Engine](https://astroengine.com.br) to create products, plans and prices, build and edit checkouts, upload checkout assets, preview changes, request publication and integrate applications with the SDK, API and signed webhooks.
+Monetize your SaaS by talking to your AI agent. [Astro Engine](https://astroengine.com.br) is Brazilian payment infrastructure for SaaS: an AI checkout builder, SaaS billing and subscriptions, and payment orchestration across your own gateways, with Pix, boleto and cards. You pay a fixed monthly plan with **zero additional transaction fees**, and the money settles directly in your gateway account.
+
+Built for vibe coding: ask Lovable, ChatGPT, Claude or Codex for something like
+
+> "I want to monetize my SaaS with two monthly plans, accept Pix and card, and have a beautiful checkout."
+
+and the agent reads your account, creates only what is missing, builds the checkout, validates it, shows the preview, requests publication (you approve it) and explains how to connect your app with the SDK, API and signed webhooks.
 
 The agent talks to the Astro remote MCP server:
 
@@ -17,6 +23,12 @@ https://api.astroengine.com.br/mcp
 - **Revocable at any time.** Open **Desenvolvedores → Agentes e publicações** in the Astro panel to see and revoke connections.
 
 ## Install
+
+| Client | Status |
+| --- | --- |
+| Lovable | Validated in real use |
+| ChatGPT | Validated in real use |
+| Claude, Claude Code, Codex | Supported with the configuration below |
 
 ### Claude Code
 
@@ -48,17 +60,32 @@ codex mcp add astro-engine --url https://api.astroengine.com.br/mcp
 codex mcp login astro-engine
 ```
 
+### Lovable
+
+Add a custom MCP server in Lovable's connectors with the URL `https://api.astroengine.com.br/mcp` and sign in to Astro when asked. For the app-side integration (backend or Supabase Edge Function), use [`LOVABLE_PROMPT.md`](LOVABLE_PROMPT.md). Never expose Astro API or webhook secrets in browser code.
+
 ### ChatGPT and other MCP clients
 
 Add a custom connector or remote MCP server with the URL `https://api.astroengine.com.br/mcp` (Streamable HTTP). The server publishes OAuth metadata at `https://api.astroengine.com.br/.well-known/oauth-protected-resource/mcp` and supports Dynamic Client Registration, so no client ID needs to be created by hand.
 
-### Lovable
+## What the agent can do
 
-Lovable projects integrate Astro from their backend (for example a Supabase Edge Function). Paste [`LOVABLE_PROMPT.md`](LOVABLE_PROMPT.md) into the project. Never expose Astro API or webhook secrets in browser code.
+| Tool | Purpose |
+| --- | --- |
+| `astro_get_account_overview` | Start here: products, plans, prices, checkouts, connected gateways with real capabilities, plan limits and pending onboarding steps |
+| `astro_get_platform_overview` | Official facts: positioning, pricing, supported gateways, when to use Astro |
+| `astro_list_products`, `astro_create_product`, `astro_create_plan`, `astro_create_price` | Offer and catalog |
+| `astro_get_checkout_design_guide` | CheckoutDocument model, every block and its options, theme, design principles and validated examples |
+| `astro_create_checkout`, `astro_get_checkout_document`, `astro_patch_checkout_document`, `astro_replace_checkout_document` | Build and edit with optimistic revisions |
+| `astro_list_checkout_assets`, `astro_upload_checkout_asset` | Images for the checkout |
+| `astro_validate_checkout` | Structure, commercial consistency (selected plan, summary and charge match) and document quality, reported separately |
+| `astro_get_checkout_preview` | Preview link for human visual review |
+| `astro_request_checkout_publication`, `astro_get_publication_status` | Publication with human approval |
+| `astro_start_gateway_setup` | Secure panel link to connect a gateway (no credentials in chat) |
+| `astro_get_integration_guide` | SDK, API and signed webhook instructions |
+| `astro_get_sales_summary` | Aggregated sales and subscriptions, no buyer personal data |
 
-## Commercial workflow
-
-Connect account → connect a gateway in the panel → create products, plans and prices → build the checkout → upload assets → validate and preview → request publication → a human approves → integrate the SDK/API and signed webhooks.
+If no gateway is connected yet, the agent keeps building the offer and checkout and sends you to the secure setup in the panel.
 
 ## Scopes
 
@@ -71,6 +98,7 @@ Connect account → connect a gateway in the panel → create products, plans an
 | `publication_requests:write` | Request publication (approval stays human) |
 | `gateway_connections:initiate` | Get the secure panel link to connect a gateway |
 | `integrations:read` | SDK, API and webhook integration guidance |
+| `sales:read` | Aggregated sales and subscription totals (no buyer personal data) |
 
 ## Package contents
 
@@ -87,6 +115,7 @@ Connect account → connect a gateway in the panel → create products, plans an
 
 - Documentation: https://astroengine.com.br/docs/
 - Developer guides: https://astroengine.com.br/docs/desenvolvedores/
+- Agents and MCP: https://astroengine.com.br/docs/desenvolvedores/agentes-mcp/
 - Webhooks: https://astroengine.com.br/docs/desenvolvedores/webhooks/
 - Privacy: https://astroengine.com.br/privacidade
 

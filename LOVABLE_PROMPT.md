@@ -1,5 +1,7 @@
 # Integrate this application with Astro Engine
 
+> Tip: connect Lovable to the Astro MCP server (`https://api.astroengine.com.br/mcp`) so the agent can also create the offer and the checkout for you. This prompt covers the app-side integration.
+
 Implement the Astro integration only in the server-side layer (Supabase Edge Function or another backend). Ask me for the checkout identifier and use the official Astro integration guide at https://astroengine.com.br/docs/desenvolvedores/.
 
 Requirements:

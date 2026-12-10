@@ -1,7 +1,7 @@
 {
   "name": "astro-engine",
-  "version": "0.1.0",
-  "description": "Build and integrate Astro products, plans and checkouts through the authenticated remote MCP server.",
+  "version": "0.2.0",
+  "description": "Brazilian payment infrastructure for SaaS through OAuth and remote MCP: understand the account, create products, plans and prices, build and personalize checkouts, validate, preview, request human-approved publication and integrate the app with SDK, API and signed webhooks. Zero additional transaction fees; money settles in your own gateway.",
   "author": {
     "name": "Astro Engine",
     "url": "https://astroengine.com.br"
@@ -9,11 +9,19 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Astro Engine",
-    "shortDescription": "Build, preview and integrate Astro checkouts.",
-    "longDescription": "Connect an Astro organization with OAuth, create catalog resources, edit CheckoutDocument directly, manage checkout assets, preview changes, request human-approved publication and receive contextual SDK, API and webhook integration guidance.",
+    "shortDescription": "Monetize your SaaS with AI: build checkouts, plans and subscriptions with Pix and cards.",
+    "longDescription": "Brazilian payment infrastructure for SaaS through OAuth and remote MCP: understand the account, create products, plans and prices, build and personalize checkouts, validate, preview, request human-approved publication and integrate the app with SDK, API and signed webhooks. Zero additional transaction fees; money settles in your own gateway.",
     "developerName": "Astro Engine",
     "category": "Developer Tools",
-    "capabilities": ["Products and plans", "CheckoutDocument editing", "Assets", "Publication approvals", "Integration guidance"],
+    "capabilities": [
+      "Account overview and onboarding",
+      "Products, plans and prices",
+      "Checkout building and design",
+      "Commercial validation",
+      "Publication approvals",
+      "Sales summary",
+      "Integration guidance"
+    ],
     "websiteURL": "https://astroengine.com.br",
     "privacyPolicyURL": "https://astroengine.com.br/privacidade",
     "defaultPrompt": "Connect my Astro account and help me build a production-ready checkout, then request publication and guide the application integration."
