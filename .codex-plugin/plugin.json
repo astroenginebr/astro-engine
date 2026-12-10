@@ -1,0 +1,22 @@
+{
+  "name": "astro-engine",
+  "version": "0.1.0",
+  "description": "Build and integrate Astro products, plans and checkouts through the authenticated remote MCP server.",
+  "author": {
+    "name": "Astro Engine",
+    "url": "https://astroengine.com.br"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Astro Engine",
+    "shortDescription": "Build, preview and integrate Astro checkouts.",
+    "longDescription": "Connect an Astro organization with OAuth, create catalog resources, edit CheckoutDocument directly, manage checkout assets, preview changes, request human-approved publication and receive contextual SDK, API and webhook integration guidance.",
+    "developerName": "Astro Engine",
+    "category": "Developer Tools",
+    "capabilities": ["Products and plans", "CheckoutDocument editing", "Assets", "Publication approvals", "Integration guidance"],
+    "websiteURL": "https://astroengine.com.br",
+    "privacyPolicyURL": "https://astroengine.com.br/privacidade",
+    "defaultPrompt": "Connect my Astro account and help me build a production-ready checkout, then request publication and guide the application integration."
+  },
+  "mcpServers": "./.mcp.json"
+}

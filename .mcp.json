@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "astro-engine": {
+      "type": "http",
+      "url": "https://api.astroengine.com.br/mcp"
+    }
+  }
+}

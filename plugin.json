@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "astro-engine",
+  "version": "0.1.0",
+  "description": "Build and integrate commercial Astro checkouts through OAuth and remote MCP.",
+  "author": {
+    "name": "Astro Engine",
+    "url": "https://astroengine.com.br"
+  },
+  "homepage": "https://astroengine.com.br/docs/",
+  "keywords": ["payments", "checkout", "subscriptions", "mcp", "saas"],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/astro-checkout/SKILL.md",
+      "interface": {
+        "displayName": "Astro Engine",
+        "shortDescription": "Build, preview and integrate Astro checkouts.",
+        "longDescription": "Create products and plans, directly edit CheckoutDocument, manage assets, preview, request human-approved publication and integrate applications with SDK, API and signed webhooks.",
+        "developerName": "Astro Engine",
+        "category": "Developer Tools",
+        "capabilities": ["Products and plans", "CheckoutDocument editing", "Assets", "Publication approvals", "Integration guidance"],
+        "websiteURL": "https://astroengine.com.br",
+        "privacyPolicyURL": "https://astroengine.com.br/privacidade",
+        "defaultPrompt": [
+          "Connect my Astro account and build a production-ready checkout.",
+          "Review my Astro checkout, preview it, and request publication.",
+          "Show me how to integrate this checkout with my app and signed webhooks."
+        ],
+        "brandColor": "#2EE37F"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "astro-engine",
+  "version": "0.1.0",
+  "description": "Build, preview and integrate Astro Engine checkouts through OAuth and the remote MCP server. Publication always requires human approval in the Astro panel.",
+  "author": {
+    "name": "Astro Engine",
+    "url": "https://astroengine.com.br"
+  },
+  "homepage": "https://astroengine.com.br/docs/",
+  "repository": "https://github.com/astroenginebr/astro-engine",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://astroengine.com.br/privacidade",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "payments",
+    "checkout",
+    "subscriptions",
+    "mcp",
+    "saas",
+    "pix"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "astro-engine": {
+      "type": "streamable-http",
+      "url": "https://api.astroengine.com.br/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://api.astroengine.com.br/oauth/authorize",
+            "tokenUrl": "https://api.astroengine.com.br/oauth/token",
+            "registrationUrl": "https://api.astroengine.com.br/oauth/register",
+            "authorizationServerBase": "https://api.astroengine.com.br/oauth",
+            "resource": "https://api.astroengine.com.br/mcp",
+            "client": { "mode": "dcr" },
+            "baseScopes": [
+              "products:read",
+              "products:write",
+              "checkouts:read",
+              "checkouts:write",
+              "checkouts:preview",
+              "assets:read",
+              "assets:write",
+              "publication_requests:write",
+              "gateway_connections:initiate",
+              "integrations:read"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

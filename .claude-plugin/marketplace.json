@@ -1,0 +1,27 @@
+{
+  "name": "astro-engine",
+  "owner": {
+    "name": "Astro Engine",
+    "url": "https://astroengine.com.br"
+  },
+  "metadata": {
+    "description": "Official Astro Engine plugins for AI coding agents."
+  },
+  "plugins": [
+    {
+      "name": "astro-engine",
+      "source": "./",
+      "description": "Build, preview and integrate Astro Engine checkouts through OAuth and the remote MCP server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Astro Engine",
+        "url": "https://astroengine.com.br"
+      },
+      "homepage": "https://astroengine.com.br/docs/",
+      "repository": "https://github.com/astroenginebr/astro-engine",
+      "license": "MIT",
+      "keywords": ["payments", "checkout", "subscriptions", "mcp", "saas", "pix"],
+      "category": "development"
+    }
+  ]
+}
